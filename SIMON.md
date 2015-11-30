@@ -21,9 +21,6 @@
 			$("#titulo").text("roig");
 		})
 		
-		
-		
-		
 	})
 	</script>
 	<style>
