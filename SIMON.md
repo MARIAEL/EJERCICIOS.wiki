@@ -164,4 +164,6 @@
 
 En el navegador veremos:  
 
-![](http://grabilla.com/05b1e-481aef1b-2a73-42fd-a0ae-f39a2fc4d793.png)
+![](http://grabilla.com/05b1e-481aef1b-2a73-42fd-a0ae-f39a2fc4d793.png)  
+
+Cuando pulsemos en cada color, nos escribirá en la pantalla inferior el nombre del color, gracias al framework **jquery**  
