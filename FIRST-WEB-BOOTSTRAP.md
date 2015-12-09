@@ -54,4 +54,8 @@ A continuación empezamos a delimitar las **col** en que queremos dividirlas.
   		<div class="col-md-4">vacio</div>
   		<div class="col-md-4">menu</div>
   </div> <!--footer end-->
-```
+```  
+
+En el navegador veríamos la estructura un poco desordenada, pero según la vayamos llenando de contenido tendrá una mejor apariencia.  
+
+![](http://grabilla.com/05c09-58e4dfcc-2dcd-4759-92ac-dd2c2fe99687.png)
