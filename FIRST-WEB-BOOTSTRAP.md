@@ -40,3 +40,18 @@ A continuación empezamos a delimitar las **col** en que queremos dividirlas.
   		<div class="col-md-8">menu</div>
   </div> <!--header end-->
 ```
+
+```html
+ <div class="row"> <!--content start-->
+  		<div class="col-md-3">lista desordenada</div>
+  		<div class="col-md-8">contenido con tres fotos y texto</div>
+  </div> <!--content end-->
+```
+
+```html
+  <div class="row"> <!--footer start-->
+  		<div class="col-md-4">direccion</div>
+  		<div class="col-md-4">vacio</div>
+  		<div class="col-md-4">menu</div>
+  </div> <!--footer end-->
+```
