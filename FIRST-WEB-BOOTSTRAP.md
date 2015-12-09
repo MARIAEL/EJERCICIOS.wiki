@@ -1,0 +1,35 @@
+En primer lugar copiar el código CDN de [bootstrap](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)  
+Después creamos la estructura que queremos que tenga nuestra web, con el **div container** en primer lugar, después las rows del header, content y footer.  
+Es muy importante poner comentarios de donde empieza y termina cada uno.  
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+<div class="container"> <!--container start-->
+  
+  <div class="row"> <!--header start-->
+  	cabecera
+  </div> <!--header end-->
+  
+  <div class="row"> <!--content start-->
+  	contenido
+  </div> <!--content end-->
+  <div class="row"> <!--footer start-->
+  	pie
+  </div> <!--footer end-->
+  
+</div> <!--container end-->
+
+</body>
+</html>
+```
