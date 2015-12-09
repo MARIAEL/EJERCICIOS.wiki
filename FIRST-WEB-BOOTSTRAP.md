@@ -33,3 +33,10 @@ Es muy importante poner comentarios de donde empieza y termina cada uno.
 </body>
 </html>
 ```
+A continuación empezamos a delimitar las **col** en que queremos dividirlas.  
+```html
+<div class="row"> <!--header start-->
+  		<div class="col-md-4">logo</div>
+  		<div class="col-md-8">menu</div>
+  </div> <!--header end-->
+```
