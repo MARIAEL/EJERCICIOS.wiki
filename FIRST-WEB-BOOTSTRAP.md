@@ -58,4 +58,4 @@ A continuación empezamos a delimitar las **col** en que queremos dividirlas.
 
 En el navegador veríamos la estructura un poco desordenada, pero según la vayamos llenando de contenido tendrá una mejor apariencia.  
 
-![](http://grabilla.com/05c09-58e4dfcc-2dcd-4759-92ac-dd2c2fe99687.png)
+![](http://grabilla.com/05c09-e925f839-d540-4739-aa73-4f81c0d3290c.png)
